@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        '请求过大。'
 		'no_compiler':      '沙箱没有可用的编译器。'
 		'link_counterpart': '用 \${language} 阅读此页面'
+		'edit_on_github':   '在 GitHub 上编辑'
 		'lang_other':       '其他语言'
 	}
 }

@@ -936,6 +936,7 @@ wg.wait()</code></pre>
 		'too_large':        'এই অনুরোধ খুব বড়।'
 		'no_compiler':      'স্যান্ডবক্সে কোনো কম্পাইলার নেই।'
 		'link_counterpart': 'এই পৃষ্ঠা \${language} ভাষায় পড়ুন'
+		'edit_on_github':   'GitHub-এ সম্পাদনা করুন'
 		'lang_other':       'অন্যান্য ভাষা'
 	}
 }

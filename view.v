@@ -206,6 +206,7 @@ pub mut:
 	solution    string
 	output      string
 	resize      string
+	edit        string
 	prev        string
 	next        string
 	run_program string
@@ -231,6 +232,7 @@ pub fn ui_for(loc string) UiStrings {
 		solution:    locale.ui_string(loc, 'solution')
 		output:      locale.ui_string(loc, 'output')
 		resize:      locale.ui_string(loc, 'resize_panes')
+		edit:        locale.ui_string(loc, 'edit_on_github')
 		prev:        locale.ui_string(loc, 'previous')
 		next:        locale.ui_string(loc, 'next')
 		run_program: locale.ui_string(loc, 'run_program')
@@ -273,7 +275,24 @@ pub:
 	next_page      ViewLink
 	counter        string
 	lang_prefix    string
+	edit_url       string
 	ui             UiStrings
+}
+
+// repo_url is the project's public home, used by the edit button.
+const repo_url = 'https://github.com/metif12/tour-of-v'
+
+// source_file returns the content file that defines a lesson.
+//
+// A lesson slug does not name a file on its own: the opening lesson lives in
+// welcome.v although its module is called mechanics, and the four tooling
+// lessons all share tooling.v. Every other lesson is in <slug>.v.
+fn source_file(slug string) string {
+	return match slug {
+		'welcome' { 'welcome.v' }
+		'cli', 'vpm', 'mcp', 'skills' { 'tooling.v' }
+		else { '${slug}.v' }
+	}
 }
 
 // build_page_view resolves a lesson page and prepares everything the template
@@ -317,6 +336,7 @@ pub fn build_page_view(t &tour.Tour, loc string, slug string, number int) !PageV
 		next_page:      page_data.next
 		counter:        counter_text(loc, ref.number, ref.total)
 		lang_prefix:    if loc == locale.default_locale { '' } else { '/' + loc }
+		edit_url:       '${repo_url}/edit/main/content/${source_file(ref.lesson.slug)}'
 		ui:             ui_for(loc)
 	}
 }

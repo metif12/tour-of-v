@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'यह अनुरोध बहुत बड़ा है।'
 		'no_compiler':      'सैंडबॉक्स में कोई कंपाइलर उपलब्ध नहीं है।'
 		'link_counterpart': 'इस पेज को \${language} में पढ़ें'
+		'edit_on_github':   'GitHub पर संपादित करें'
 		'lang_other':       'अन्य भाषाएँ'
 	}
 }

@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'Запрос слишком велик.'
 		'no_compiler':      'В песочнице нет компилятора.'
 		'link_counterpart': 'Читать эту страницу на \${language}'
+		'edit_on_github':   'Редактировать на GitHub'
 		'lang_other':       'Другие языки'
 	}
 }

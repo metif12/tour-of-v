@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'Esta solicitud es demasiado grande.'
 		'no_compiler':      'El sandbox no tiene compilador disponible.'
 		'link_counterpart': 'Leer esta página en \${language}'
+		'edit_on_github':   'Editar en GitHub'
 		'lang_other':       'Otros idiomas'
 	}
 }

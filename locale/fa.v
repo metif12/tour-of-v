@@ -978,6 +978,7 @@ v skills update</code></pre>
 		'too_large':        'این درخواست بیش از حد بزرگ است.'
 		'no_compiler':      'هیچ کامپایلری در صندوق در دسترس نیست.'
 		'link_counterpart': 'این صفحه را به \${language} بخوانید'
+		'edit_on_github':   'ویرایش در GitHub'
 		'lang_other':       'زبان‌های دیگر'
 	}
 }

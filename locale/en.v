@@ -59,5 +59,6 @@ pub const en = Text{
 		'no_compiler':      'The sandbox has no compiler available.'
 		'link_counterpart': 'Read this page in \${language}'
 		'lang_other':       'Other languages'
+		'edit_on_github':   'Edit on GitHub'
 	}
 }

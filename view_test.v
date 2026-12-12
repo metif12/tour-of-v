@@ -190,3 +190,16 @@ fn test_build_page_view_rejects_unknown_page() {
 	} else {
 	}
 }
+
+// The edit button has to land on the file a reader would actually change, and
+// a lesson slug does not always name one: the opening lesson is in welcome.v
+// and the four tooling lessons share tooling.v.
+fn test_edit_url_points_at_the_lesson_source() {
+	t := real_tour()
+	welcome := build_page_view(t, 'en', 'welcome', 1)!
+	assert welcome.edit_url == 'https://github.com/metif12/tour-of-v/edit/main/content/welcome.v'
+	basics := build_page_view(t, 'en', 'basics', 1)!
+	assert basics.edit_url.ends_with('/content/basics.v')
+	cli := build_page_view(t, 'en', 'cli', 1)!
+	assert cli.edit_url.ends_with('/content/tooling.v')
+}

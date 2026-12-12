@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'Permintaan ini terlalu besar.'
 		'no_compiler':      'Sandbox tidak memiliki kompiler.'
 		'link_counterpart': 'Baca halaman ini dalam \${language}'
+		'edit_on_github':   'Sunting di GitHub'
 		'lang_other':       'Bahasa lain'
 	}
 }

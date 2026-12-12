@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'Bu istek çok büyük.'
 		'no_compiler':      "Sandbox'ta derleyici yok."
 		'link_counterpart': 'Bu sayfayı \${language} dilinde oku'
+		'edit_on_github':   'GitHub üzerinde düzenle'
 		'lang_other':       'Diğer diller'
 	}
 }

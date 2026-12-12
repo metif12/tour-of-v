@@ -936,6 +936,7 @@ wg.wait()</code></pre>
 		'too_large':        'リクエストが大きすぎます。'
 		'no_compiler':      'サンドビックスにコンパイラがありません。'
 		'link_counterpart': 'このページを \${language} で読む'
+		'edit_on_github':   'GitHub で編集'
 		'lang_other':       'その他の言語'
 	}
 }

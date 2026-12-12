@@ -776,6 +776,7 @@ ch.close()  // this is the one</code></pre>
 		'too_large':        '요청이 너무 큽니다.'
 		'no_compiler':      '샌드박스에 컴파일러가 없습니다.'
 		'link_counterpart': '이 페이지를 \${language}로 읽기'
+		'edit_on_github':   'GitHub에서 편집'
 		'lang_other':       '다른 언어'
 	}
 }

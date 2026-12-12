@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'هذا الطلب كبير جدا.'
 		'no_compiler':      'لا يوجد مترجم متاح في الصندوق الرملي.'
 		'link_counterpart': 'قراءة هذه الصفحة بـ \${language}'
+		'edit_on_github':   'تحرير على GitHub'
 		'lang_other':       'لغات أخرى'
 	}
 }

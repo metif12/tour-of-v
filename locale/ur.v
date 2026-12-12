@@ -958,6 +958,7 @@ v skills update</code></pre>
 		'too_large':        'یہ درخواست بہت بڑی ہے۔'
 		'no_compiler':      'سینڈ باکس میں کوئی کمپائلر دستیاب نہیں ہے۔'
 		'link_counterpart': 'یہ صفحہ \${language} میں پڑھیں'
+		'edit_on_github':   'GitHub پر ترمیم کریں'
 		'lang_other':       'دیگر زبانیں'
 	}
 }

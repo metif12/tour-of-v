@@ -471,5 +471,6 @@ v skills update</code></pre>
 		'no_compiler':      'Der Sandbox steht kein Compiler zur Verfügung.'
 		'link_counterpart': 'Diese Seite auf \${language} lesen'
 		'lang_other':       'Weitere Sprachen'
+		'edit_on_github':   'Auf GitHub bearbeiten'
 	}
 }
