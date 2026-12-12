@@ -14,21 +14,22 @@ The Go Tour teaches a language by showing a program on every page and letting
 the reader change it and run it. This is that idea, for V, with V's own
 material rather than a transliteration of Go's.
 
-Eight lessons, in reading order:
+Nine modules, in reading order:
 
-| Lesson | Pages | State |
+| Module | Pages | State |
 |---|---|---|
 | `welcome` — how to use the tour | 5 | written |
-| `basics` — modules, variables, functions | 12 | written |
+| `basics` — modules, variables, functions | 13 | written |
 | `controlflow` — for, if, match, defer | 10 | written |
 | `moretypes` — structs, arrays, slices, maps, strings | 8 | written |
 | `optionresult` — Option and Result in depth | 4 | written |
 | `methods` — interfaces, embedding, `str` | 5 | written |
 | `generics` — type parameters | 6 | written |
-| `concurrency` — spawn, channels, lock | 11 | written |
+| `concurrency` — spawn, channels, lock | 10 | written |
+| `tooling` — the command line, packages, agents | 4 | written |
 
-61 pages of content across 66 example programs. All 8 lessons are written and
-translated into 16 locales.
+65 pages of content across 70 example programs. All nine modules are written
+and translated into 16 locales.
 
 ## How it is put together
 
@@ -39,6 +40,7 @@ api/              the JSON endpoints
 runner/           compiling and running submitted code
 tour/             navigation: the flat page sequence
 content/          the lessons, and the example programs
+tools/            the example checker, run against a live tour
 templates/        veb templates
 static/           CodeMirror 5 (vendored), the V mode, app.js, app.css
 ```
@@ -154,8 +156,9 @@ permits flag injection. This tour accepts none.
 
 Working and verified:
 
-- All 45 pages of content compile, and all 39 example programs compile and run
-  with correct output and no compiler noise.
+- All 65 pages of content compile. Every runnable example program compiles
+  and runs with the expected output; the six unfinished exercise stubs are
+  skipped by design, and the deliberately broken one still fails to compile.
 - The server renders every lesson, the list, and real 404s for unknown lessons,
   out-of-range pages and wrong URL depth.
 - The editor, keyboard shortcuts, persistence, TOC and themes work in a browser.

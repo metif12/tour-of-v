@@ -12,6 +12,7 @@ pub const ru = Text{
 		'methods':      'Методы и интерфейсы'
 		'generics':     'Дженерики'
 		'concurrency':  'Конкурентность'
+		'tooling':      'Инструменты'
 	}
 	lessons: {
 		'welcome':      'Первые шаги'
@@ -22,6 +23,10 @@ pub const ru = Text{
 		'methods':      'Методы и интерфейсы'
 		'generics':     'Дженерики'
 		'concurrency':  'Конкурентность'
+		'cli':          'Повседневные команды'
+		'vpm':          'Пакеты с vpm'
+		'mcp':          'Агенты с v mcp'
+		'skills':       'Руководство с v skills'
 	}
 	pages:   {
 		'welcome/1':      PageText{

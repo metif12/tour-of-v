@@ -12,6 +12,7 @@ pub const de = Text{
 		'methods':      'Methoden und Schnittstellen'
 		'generics':     'Generics'
 		'concurrency':  'Nebenläufigkeit'
+		'tooling':      'Werkzeuge'
 	}
 	lessons: {
 		'welcome':      'Erste Schritte'
@@ -22,6 +23,10 @@ pub const de = Text{
 		'methods':      'Methoden und Schnittstellen'
 		'generics':     'Generics'
 		'concurrency':  'Nebenläufigkeit'
+		'cli':          'Alltägliche Befehle'
+		'vpm':          'Pakete mit vpm'
+		'mcp':          'Agenten mit v mcp'
+		'skills':       'Anleitungen mit v skills'
 	}
 	pages:   {
 		'welcome/1':       PageText{

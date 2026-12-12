@@ -12,6 +12,7 @@ pub const ar = Text{
 		'methods':      'الدوال والواجهات'
 		'generics':     'التعميمات'
 		'concurrency':  'التزامن'
+		'tooling':      'الأدوات'
 	}
 	lessons: {
 		'welcome':      'البداية'
@@ -22,6 +23,10 @@ pub const ar = Text{
 		'methods':      'الدوال والواجهات'
 		'generics':     'التعميمات'
 		'concurrency':  'التزامن'
+		'cli':          'الأوامر اليومية'
+		'vpm':          'الحزم باستخدام vpm'
+		'mcp':          'الوكلاء باستخدام v mcp'
+		'skills':       'الإرشاد باستخدام v skills'
 	}
 	pages:   {
 		'welcome/1':      PageText{

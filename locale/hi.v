@@ -12,6 +12,7 @@ pub const hi = Text{
 		'methods':      'विधियाँ और इंटरफ़ेस'
 		'generics':     'जेनरिक्स'
 		'concurrency':  'समवर्तिता'
+		'tooling':      'टूलिंग'
 	}
 	lessons: {
 		'welcome':      'शुरुआत'
@@ -22,6 +23,10 @@ pub const hi = Text{
 		'methods':      'विधियाँ और इंटरफ़ेस'
 		'generics':     'जेनरिक्स'
 		'concurrency':  'समवर्तिता'
+		'cli':          'रोज़मर्रा के कमांड'
+		'vpm':          'vpm के साथ पैकेज'
+		'mcp':          'v mcp के साथ एजेंट'
+		'skills':       'v skills के साथ मार्गदर्शन'
 	}
 	pages:   {
 		'welcome/1':      PageText{

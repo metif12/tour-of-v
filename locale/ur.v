@@ -12,6 +12,7 @@ pub const ur = Text{
 		'methods':      'طریقے اور انٹرفیسز'
 		'generics':     'جنرکس'
 		'concurrency':  'ہم وقتی'
+		'tooling':      'اوزار'
 	}
 	lessons: {
 		'welcome':      'شروعات'
@@ -22,6 +23,10 @@ pub const ur = Text{
 		'methods':      'طریقے اور انٹرفیسز'
 		'generics':     'جنرکس'
 		'concurrency':  'ہم وقتی'
+		'cli':          'روزمرہ کے کمانڈز'
+		'vpm':          'vpm کے ساتھ پیکجز'
+		'mcp':          'v mcp کے ساتھ ایجنٹس'
+		'skills':       'v skills کے ساتھ رہنمائی'
 	}
 	pages:   {
 		'welcome/1':      PageText{

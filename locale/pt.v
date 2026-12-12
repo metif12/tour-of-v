@@ -12,6 +12,7 @@ pub const pt = Text{
 		'methods':      'Métodos e interfaces'
 		'generics':     'Genéricos'
 		'concurrency':  'Concorrência'
+		'tooling':      'Ferramentas'
 	}
 	lessons: {
 		'welcome':      'Primeiros passos'
@@ -22,6 +23,10 @@ pub const pt = Text{
 		'methods':      'Métodos e interfaces'
 		'generics':     'Genéricos'
 		'concurrency':  'Concorrência'
+		'cli':          'Comandos do dia a dia'
+		'vpm':          'Pacotes com vpm'
+		'mcp':          'Agentes com v mcp'
+		'skills':       'Orientação com v skills'
 	}
 	pages:   {
 		'welcome/1':      PageText{

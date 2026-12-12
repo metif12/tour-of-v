@@ -18,9 +18,9 @@ fn (t &Tour) summary() string {
 
 fn main() {
 	t := Tour{
-		lessons:  8
-		pages:    45
-		examples: 48
+		lessons:  9
+		pages:    65
+		examples: 70
 	}
 	println(t.summary())
 

@@ -12,6 +12,7 @@ pub const tr = Text{
 		'methods':      'Metotlar ve arayüzler'
 		'generics':     'Generics'
 		'concurrency':  'Eşzamanlılık'
+		'tooling':      'Araçlar'
 	}
 	lessons: {
 		'welcome':      'Başlangıç'
@@ -22,6 +23,10 @@ pub const tr = Text{
 		'methods':      'Metotlar ve arayüzler'
 		'generics':     'Generics'
 		'concurrency':  'Eşzamanlılık'
+		'cli':          'Günlük komutlar'
+		'vpm':          'vpm ile paketler'
+		'mcp':          'v mcp ile ajanlar'
+		'skills':       'v skills ile rehberlik'
 	}
 	pages:   {
 		'welcome/1':      PageText{

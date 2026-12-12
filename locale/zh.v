@@ -12,6 +12,7 @@ pub const zh = Text{
 		'methods':      '方法和接口'
 		'generics':     '泛型'
 		'concurrency':  '并发'
+		'tooling':      '工具'
 	}
 	lessons: {
 		'welcome':      '入门'
@@ -22,6 +23,10 @@ pub const zh = Text{
 		'methods':      '方法和接口'
 		'generics':     '泛型'
 		'concurrency':  '并发'
+		'cli':          '日常命令'
+		'vpm':          '用 vpm 管理包'
+		'mcp':          '用 v mcp 接入智能体'
+		'skills':       '用 v skills 提供指引'
 	}
 	pages:   {
 		'welcome/1':      PageText{

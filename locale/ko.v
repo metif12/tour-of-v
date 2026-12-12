@@ -12,6 +12,7 @@ pub const ko = Text{
 		'methods':      '메서드와 인터페이스'
 		'generics':     '제네릭'
 		'concurrency':  '동시성'
+		'tooling':      '도구'
 	}
 	lessons: {
 		'welcome':      '시작하기'
@@ -22,6 +23,10 @@ pub const ko = Text{
 		'methods':      '메서드와 인터페이스'
 		'generics':     '제네릭'
 		'concurrency':  '동시성'
+		'cli':          '일상 명령어'
+		'vpm':          'vpm으로 패키지'
+		'mcp':          'v mcp로 에이전트'
+		'skills':       'v skills로 안내'
 	}
 	pages:   {
 		'welcome/1':      PageText{

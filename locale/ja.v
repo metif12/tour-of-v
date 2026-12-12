@@ -12,6 +12,7 @@ pub const ja = Text{
 		'methods':      'メソッドとインターフェース'
 		'generics':     'ジェネリクス'
 		'concurrency':  '並行処理'
+		'tooling':      'ツール'
 	}
 	lessons: {
 		'welcome':      'はじめに'
@@ -22,6 +23,10 @@ pub const ja = Text{
 		'methods':      'メソッドとインターフェース'
 		'generics':     'ジェネリクス'
 		'concurrency':  '並行処理'
+		'cli':          '日常のコマンド'
+		'vpm':          'vpm でパッケージ'
+		'mcp':          'v mcp でエージェント'
+		'skills':       'v skills でガイダンス'
 	}
 	pages:   {
 		'welcome/1':      PageText{

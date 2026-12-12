@@ -12,6 +12,7 @@ pub const id = Text{
 		'methods':      'Metode dan antarmuka'
 		'generics':     'Generik'
 		'concurrency':  'Konkurensi'
+		'tooling':      'Perkakas'
 	}
 	lessons: {
 		'welcome':      'Memulai'
@@ -22,6 +23,10 @@ pub const id = Text{
 		'methods':      'Metode dan antarmuka'
 		'generics':     'Generik'
 		'concurrency':  'Konkurensi'
+		'cli':          'Perintah sehari-hari'
+		'vpm':          'Paket dengan vpm'
+		'mcp':          'Agen dengan v mcp'
+		'skills':       'Panduan dengan v skills'
 	}
 	pages:   {
 		'welcome/1':      PageText{

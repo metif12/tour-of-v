@@ -23,6 +23,7 @@ pub const fa = Text{
 		'methods':      'متدها و اینترفیس‌ها'
 		'generics':     'ژنریک‌ها'
 		'concurrency':  'هم‌روندگی'
+		'tooling':      'ابزارها'
 	}
 	lessons: {
 		'welcome':      'خوش آمدید!'
@@ -33,6 +34,10 @@ pub const fa = Text{
 		'methods':      'متدها و اینترفیس‌ها'
 		'generics':     'ژنریک‌ها'
 		'concurrency':  'هم‌روندگی'
+		'cli':          'دستورهای روزمره'
+		'vpm':          'بسته‌ها با vpm'
+		'mcp':          'عامل‌ها با v mcp'
+		'skills':       'راهنما با v skills'
 	}
 	pages:   {
 		'welcome/1':      PageText{

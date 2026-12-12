@@ -12,6 +12,7 @@ pub const bn = Text{
 		'methods':      'পদ্ধতি এবং ইন্টারফেস'
 		'generics':     'জেনেরিক্স'
 		'concurrency':  'সমবর্তিতা'
+		'tooling':      'সরঞ্জাম'
 	}
 	lessons: {
 		'welcome':      'শুরু করা'
@@ -22,6 +23,10 @@ pub const bn = Text{
 		'methods':      'পদ্ধতি এবং ইন্টারফেস'
 		'generics':     'জেনেরিক্স'
 		'concurrency':  'সমবর্তিতা'
+		'cli':          'প্রতিদিনের কমান্ড'
+		'vpm':          'vpm দিয়ে প্যাকেজ'
+		'mcp':          'v mcp দিয়ে এজেন্ট'
+		'skills':       'v skills দিয়ে নির্দেশনা'
 	}
 	pages:   {
 		'welcome/1':      PageText{
